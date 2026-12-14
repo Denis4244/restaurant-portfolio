@@ -155,7 +155,7 @@
       <div class="footer-col"><h4>Контакти</h4><p>вул. Воздвиженська, 12</p><p>Київ, Україна</p><a href="tel:+380442345678">+38 (044) 234 56 78</a><a href="mailto:hello@verba.example">hello@verba.example</a></div>
       <div class="footer-col"><h4>Графік роботи</h4><p>Понеділок — неділя</p><p>12:00 — 23:00</p><a href="#booking">Забронювати столик ↗</a></div>
     </div>
-    <div class="footer-bottom"><span>© <span id="year"></span> VERBA. Усі права захищені.</span><span class="demo-disclaimer">Демонстраційний макет: назва ресторану, адреса, контакти, меню, ціни та інша інформація вигадані й наведені лише для прикладу. Форма бронювання демонстраційна — дані нікуди не надсилаються, реальне бронювання не створюється.</span></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> VERBA. Усі права захищені.</span><span class="demo-disclaimer"></span></div>
   </div></footer>
 
   <script>
@@ -201,7 +201,7 @@
       const data = new FormData(form);
       const date = new Date(`${data.get('date')}T00:00:00`).toLocaleDateString('uk-UA', {day:'numeric', month:'long', year:'numeric'});
       const status = document.getElementById('formStatus');
-      status.innerHTML = `<strong>Демо-запит сформовано!</strong>${String(data.get('name')).replace(/[<>]/g,'')} — ${date}, ${String(data.get('time'))}, гостей: ${String(data.get('guests'))}. Це лише демонстрація: запит не надіслано, бронювання не створено.`;
+      status.innerHTML = `<strong>Запит сформовано!</strong>${String(data.get('name')).replace(/[<>]/g,'')} — ${date}, ${String(data.get('time'))}, гостей: ${String(data.get('guests'))}.`;
       status.classList.add('show');
       status.scrollIntoView({behavior:'smooth', block:'nearest'});
     });
